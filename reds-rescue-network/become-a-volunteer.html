@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Red's Rescue Network - Volunteer Sign-up</title>
+    <link rel="stylesheet" href="css/styles.css"/>
+  </head>
+
+  <body>
+    <div class="page-wrapper">
+      <header>
+        <div class="title-box">
+          <h1>Red's Rescue Network</h1>
+        </div>
+
+        <div class="header-right">
+          <div class="speech-bubble">Thanks for stopping by!</div>
+          <a href="index.html">
+            <img
+              src="images/logo.png"
+              alt="Red's Rescue Network Logo"
+              class="logo"
+            />
+          </a>
+        </div>
+      </header>
+
+      <nav>
+        <div class="container">
+          <ul>
+            <li><a href="about-us.html">About Us</a></li>
+
+            <li class="dropdown">
+              <a href="adopt.html">Adopt</a>
+              <ul class="dropdown-menu">
+                <li><a href="cats.html">Cats</a></li>
+                <li><a href="dogs.html">Dogs</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="volunteer.html">Volunteer</a>
+              <ul class="dropdown-menu">
+                <li><a href="foster.html">Foster</a></li>
+                <li>
+                  <a href="become-a-volunteer.html">Become a Volunteer</a>
+                </li>
+              </ul>
+            </li>
+
+            <li><a href="donate.html">Donate</a></li>
+
+            <li class="dropdown">
+              <a href="services.html">Services</a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="surrender-your-pet.html">Surrender Your Pet</a>
+                </li>
+                <li><a href="microchipping.html">Microchipping</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <main>
+        <div class="form-page-wrapper">
+          <div class="form-title-banner">
+            <h2>Volunteer Application Form</h2>
+          </div>
+          <form action="thank-you.html" method="get" class="adoption-form-box">
+            <div class="form-group">
+              <label for="applicant-name">Name (First &amp; Last):*</label>
+              <input
+                type="text"
+                id="applicant-name"
+                name="applicant-name"
+                required
+/>
+            </div>
+
+            <div class="form-group">
+              <label for="applicant-email">Email:*</label>
+              <input
+                type="email"
+                id="applicant-email"
+                name="applicant-email"
+                required
+/>
+            </div>
+
+            <div class="form-group">
+              <label for="applicant-phone">Phone Number:*</label>
+              <input
+                type="tel"
+                id="applicant-phone"
+                name="applicant-phone"
+                required
+/>
+            </div>
+
+            <fieldset class="form-group radio-group">
+              <legend>
+                Areas You'd Like to Help With (Select all that apply):
+              </legend>
+              <label class="radio-option">
+                <input
+                  type="checkbox"
+                  name="volunteer-role"
+                  value="adoption-events"
+                />
+                Adoption Events &amp; Booths
+              </label>
+              <label class="radio-option">
+                <input
+                  type="checkbox"
+                  name="volunteer-role"
+                  value="transport"
+                />
+                Pet Transport (Vet &amp; Foster Runs)
+              </label>
+              <label class="radio-option">
+                <input type="checkbox" name="volunteer-role" value="supplies"/>
+                Supply &amp; Donation Sorting
+              </label>
+              <label class="radio-option">
+                <input
+                  type="checkbox"
+                  name="volunteer-role"
+                  value="social-media"
+                />
+                Photography &amp; Social Media
+              </label>
+            </fieldset>
+
+            <fieldset class="form-group radio-group">
+              <legend>Typical Availability:*</legend>
+              <label class="radio-option">
+                <input
+                  type="radio"
+                  name="availability"
+                  value="weekdays"
+                  required
+/>
+                Weekdays
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="availability" value="weekends"/>
+                Weekends
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="availability" value="flexible"/>
+                Flexible / Both
+              </label>
+            </fieldset>
+
+            <div class="form-group">
+              <label for="volunteer-experience">Tell us about any experience with dogs, cats, or community events:</label>
+              <textarea
+                id="volunteer-experience"
+                name="volunteer-experience"
+                rows="3"
+              ></textarea>
+            </div>
+
+            <div class="form-bottom-row">
+              <div class="form-group">
+                <label for="volunteer-notes">Anything else you'd like our volunteer coordinator to know?</label>
+                <textarea
+                  id="volunteer-notes"
+                  name="volunteer-notes"
+                  rows="3"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="form-submit-btn">SUBMIT</button>
+            </div>
+          </form>
+        </div>
+      </main>
+
+      <footer>
+        <span>Copyright &copy; 2026</span>
+        <span>redsrescuenetwork.org</span>
+      </footer>
+    </div>
+  </body>
+</html>

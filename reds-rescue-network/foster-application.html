@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Red's Rescue Network - Foster Application</title>
+    <link rel="stylesheet" href="css/styles.css"/>
+  </head>
+
+  <body>
+    <div class="page-wrapper">
+      <header>
+        <div class="title-box">
+          <h1>Red's Rescue Network</h1>
+        </div>
+
+        <div class="header-right">
+          <div class="speech-bubble">Thanks for stopping by!</div>
+          <a href="index.html">
+            <img
+              src="images/logo.png"
+              alt="Red's Rescue Network Logo"
+              class="logo"
+            />
+          </a>
+        </div>
+      </header>
+
+      <nav>
+        <div class="container">
+          <ul>
+            <li><a href="about-us.html">About Us</a></li>
+
+            <li class="dropdown">
+              <a href="adopt.html">Adopt</a>
+              <ul class="dropdown-menu">
+                <li><a href="cats.html">Cats</a></li>
+                <li><a href="dogs.html">Dogs</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="volunteer.html">Volunteer</a>
+              <ul class="dropdown-menu">
+                <li><a href="foster.html">Foster</a></li>
+                <li>
+                  <a href="become-a-volunteer.html">Become a Volunteer</a>
+                </li>
+              </ul>
+            </li>
+
+            <li><a href="donate.html">Donate</a></li>
+
+            <li class="dropdown">
+              <a href="services.html">Services</a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="surrender-your-pet.html">Surrender Your Pet</a>
+                </li>
+                <li><a href="microchipping.html">Microchipping</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <main>
+        <div class="form-page-wrapper">
+          <div class="form-title-banner">
+            <h2>Foster Home Application</h2>
+          </div>
+          <form action="thank-you.html" method="get" class="adoption-form-box">
+            <div class="form-group">
+              <label for="applicant-name">Name (First &amp; Last):*</label>
+              <input
+                type="text"
+                id="applicant-name"
+                name="applicant-name"
+                required
+/>
+            </div>
+
+            <div class="form-group">
+              <label for="applicant-email">Email:*</label>
+              <input
+                type="email"
+                id="applicant-email"
+                name="applicant-email"
+                required
+/>
+            </div>
+
+            <div class="form-group">
+              <label for="applicant-phone">Phone Number:*</label>
+              <input
+                type="tel"
+                id="applicant-phone"
+                name="applicant-phone"
+                required
+/>
+            </div>
+
+            <fieldset class="form-group radio-group">
+              <legend>Home Type:*</legend>
+              <label class="radio-option">
+                <input type="radio" name="home-type" value="house" required/>
+                House
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="home-type" value="apartment"/>
+                Apartment
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="home-type" value="townhome"/>
+                Townhome
+              </label>
+            </fieldset>
+
+            <div class="form-group">
+              <label for="pet-interest">Which animals are you open to fostering?</label>
+              <textarea
+                id="pet-interest"
+                name="pet-interest"
+                rows="3"
+              ></textarea>
+            </div>
+
+            <div class="form-bottom-row">
+              <div class="form-group">
+                <label for="intake-availability">Tell us about your daily schedule, current pets, and availability for a foster intake call:</label>
+                <textarea
+                  id="intake-availability"
+                  name="intake-availability"
+                  rows="3"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="form-submit-btn">SUBMIT</button>
+            </div>
+          </form>
+        </div>
+      </main>
+
+      <footer>
+        <span>Copyright &copy; 2026</span>
+        <span>redsrescuenetwork.org</span>
+      </footer>
+    </div>
+  </body>
+</html>
